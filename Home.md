@@ -3,10 +3,10 @@
 ***
 ### 가고싶은 카페를 편하게 갈 수 있게, Cafe.in
 
-> .....설명.....
-> blah blah
-> blah blah
-<hr />
+> .....설명.....   
+> blah blah   
+> blah blah   
+<hr />   
 
 
 
