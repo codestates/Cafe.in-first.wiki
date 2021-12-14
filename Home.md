@@ -7,6 +7,12 @@
 > blah blah   
 > blah blah   
 <hr />   
+   
+   
+### 사용한 기술 스택
+![stack](https://user-images.githubusercontent.com/65543775/145970948-cdeceacb-3101-4f4d-80de-ec6b8cde5ffc.png)   
+   
+<hr />
 
 
 
