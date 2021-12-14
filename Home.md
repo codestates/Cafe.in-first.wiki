@@ -14,5 +14,13 @@
    
 <hr />
 
-
+### Team Cafe.in   
+      
+   
+|Name|Position|
+|:---:|:---:|
+|문기훈(팀장)|<span style="color: red">Back-end</span>|
+|양승준|<span style="color: red">Back-end</span>|
+|박세현|<span style="color: blue">Front-end</span>|
+|김윤재|<span style="color: blue">Front-end</span>|
 
