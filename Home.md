@@ -8,13 +8,14 @@
 > blah blah   
 <hr />   
    
-   
+ 
 * **_Tech Stack_**
 ![stack](https://user-images.githubusercontent.com/65543775/145970948-cdeceacb-3101-4f4d-80de-ec6b8cde5ffc.png)   
    
 <hr />
 
-* **_Team Cafe.in _**
+
+* **_Team Cafe.in_** 
       
    
 |Name|Position|
